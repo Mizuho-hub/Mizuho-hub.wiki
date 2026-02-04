@@ -10,5 +10,4 @@
 
 ### ゲームへのリンク
 
-[こちらのリンクから遊べます。]
-(https://mizuho-hub.github.io/assessment/)
+[こちらのリンクから遊べます。](https://mizuho-hub.github.io/assessment/)
