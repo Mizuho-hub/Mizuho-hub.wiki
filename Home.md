@@ -4,4 +4,11 @@
 
 <i>あなたの名前を入力して診断するボタンを押してください。</i>
 
-### これは [こちらのリンクから遊べます。](https://mizuho-hub.github.io/assessment/)h3 タグです。
+### 診断結果の詳細
+
+[診断結果の詳細はこちら](Results)
+
+### ゲームへのリンク
+
+[こちらのリンクから遊べます。]
+(https://mizuho-hub.github.io/assessment/)
